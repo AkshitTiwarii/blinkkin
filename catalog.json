@@ -1,0 +1,2459 @@
+{
+  "owner": "akshittiwarii",
+  "states": [
+    "Idle",
+    "Loading",
+    "Success",
+    "Error",
+    "Empty",
+    "Offline",
+    "Searching",
+    "Uploading",
+    "Locked",
+    "Lost",
+    "Maintenance",
+    "New message"
+  ],
+  "regions": [
+    "Identity",
+    "Actions",
+    "Feedback",
+    "Type",
+    "Studio",
+    "Sound",
+    "Hardware",
+    "Paper",
+    "Directions",
+    "Faces",
+    "Emblems",
+    "Rewards",
+    "Reactions",
+    "Modules",
+    "Bitmaps",
+    "Patterns",
+    "Workspace",
+    "Prisms",
+    "Keycaps",
+    "Postcards"
+  ],
+  "palettes": [
+    "Original",
+    "Signal",
+    "Porcelain",
+    "Arcade",
+    "Espresso",
+    "Cherry",
+    "Alpine",
+    "Mauve",
+    "Sherbet",
+    "Print",
+    "Meadow",
+    "Clay",
+    "Rouge",
+    "Citrus",
+    "Mint",
+    "Graphite"
+  ],
+  "characters": [
+    {
+      "id": 0,
+      "name": "Pivot",
+      "region": "Identity",
+      "use": "Portfolio logo",
+      "story": "Turns one notch, then looks back.",
+      "color": "#d1fc48"
+    },
+    {
+      "id": 1,
+      "name": "Ribbon",
+      "region": "Identity",
+      "use": "Studio signature",
+      "story": "A folded strip winds up and snaps into place.",
+      "color": "#ff623d"
+    },
+    {
+      "id": 2,
+      "name": "Tandem",
+      "region": "Identity",
+      "use": "Team avatar",
+      "story": "Two glances meet in the middle.",
+      "color": "#ff98cc"
+    },
+    {
+      "id": 3,
+      "name": "Echo",
+      "region": "Identity",
+      "use": "Audio profile",
+      "story": "A set of arches pulses from the inside out.",
+      "color": "#f6f0df"
+    },
+    {
+      "id": 4,
+      "name": "Facet",
+      "region": "Identity",
+      "use": "Project cover",
+      "story": "A cut gem catches the light.",
+      "color": "#ffbf44"
+    },
+    {
+      "id": 5,
+      "name": "Ping",
+      "region": "Actions",
+      "use": "Availability",
+      "story": "A beacon sends a soft double pulse.",
+      "color": "#7cebb0"
+    },
+    {
+      "id": 6,
+      "name": "Aside",
+      "region": "Actions",
+      "use": "Contact link",
+      "story": "A chat bubble leans in to listen.",
+      "color": "#ff9bcb"
+    },
+    {
+      "id": 7,
+      "name": "Relay",
+      "region": "Actions",
+      "use": "Send message",
+      "story": "A paper dart draws a short trail.",
+      "color": "#fc7545"
+    },
+    {
+      "id": 8,
+      "name": "Keep",
+      "region": "Actions",
+      "use": "Bookmark",
+      "story": "A ribbon tucks into its sleeve.",
+      "color": "#ffce4d"
+    },
+    {
+      "id": 9,
+      "name": "Cheer",
+      "region": "Actions",
+      "use": "Appreciation",
+      "story": "Two beats and a wink.",
+      "color": "#ff596a"
+    },
+    {
+      "id": 10,
+      "name": "Tempo",
+      "region": "Feedback",
+      "use": "Loading",
+      "story": "A broken orbit tracks the wait.",
+      "color": "#e2fc74"
+    },
+    {
+      "id": 11,
+      "name": "Scout",
+      "region": "Feedback",
+      "use": "Search",
+      "story": "A lens checks both sides.",
+      "color": "#ffb245"
+    },
+    {
+      "id": 12,
+      "name": "Bravo",
+      "region": "Feedback",
+      "use": "Confirmation",
+      "story": "A check lands and sparks fly.",
+      "color": "#8ce8b3"
+    },
+    {
+      "id": 13,
+      "name": "Drift",
+      "region": "Feedback",
+      "use": "Offline",
+      "story": "Two halves reach for a connection.",
+      "color": "#f4b8d4"
+    },
+    {
+      "id": 14,
+      "name": "Detour",
+      "region": "Feedback",
+      "use": "404 page",
+      "story": "A turn sign checks the way back.",
+      "color": "#fc7142"
+    },
+    {
+      "id": 15,
+      "name": "Query",
+      "region": "Type",
+      "use": "Help center",
+      "story": "Type · Help center",
+      "color": "#ffbe3d"
+    },
+    {
+      "id": 16,
+      "name": "Bang",
+      "region": "Type",
+      "use": "Alert",
+      "story": "Type · Alert",
+      "color": "#ff6443"
+    },
+    {
+      "id": 17,
+      "name": "Join",
+      "region": "Type",
+      "use": "Collaboration",
+      "story": "Type · Collaboration",
+      "color": "#ffa7cc"
+    },
+    {
+      "id": 18,
+      "name": "Count",
+      "region": "Type",
+      "use": "Topics",
+      "story": "Type · Topics",
+      "color": "#81e7ab"
+    },
+    {
+      "id": 19,
+      "name": "Mention",
+      "region": "Type",
+      "use": "Social handle",
+      "story": "Type · Social handle",
+      "color": "#d6fb52"
+    },
+    {
+      "id": 20,
+      "name": "Pause",
+      "region": "Type",
+      "use": "Reading break",
+      "story": "Type · Reading break",
+      "color": "#d5addc"
+    },
+    {
+      "id": 21,
+      "name": "Split",
+      "region": "Type",
+      "use": "Discount",
+      "story": "Type · Discount",
+      "color": "#ff5972"
+    },
+    {
+      "id": 22,
+      "name": "Note",
+      "region": "Type",
+      "use": "Footnotes",
+      "story": "Type · Footnotes",
+      "color": "#f5eacf"
+    },
+    {
+      "id": 23,
+      "name": "Quote",
+      "region": "Type",
+      "use": "Testimonial",
+      "story": "Type · Testimonial",
+      "color": "#ff9456"
+    },
+    {
+      "id": 24,
+      "name": "Stack",
+      "region": "Type",
+      "use": "Code snippet",
+      "story": "Type · Code snippet",
+      "color": "#d6fb52"
+    },
+    {
+      "id": 25,
+      "name": "Ratio",
+      "region": "Type",
+      "use": "Aspect ratio",
+      "story": "Type · Aspect ratio",
+      "color": "#fb846f"
+    },
+    {
+      "id": 26,
+      "name": "Equal",
+      "region": "Type",
+      "use": "Comparison",
+      "story": "Type · Comparison",
+      "color": "#81e7ab"
+    },
+    {
+      "id": 27,
+      "name": "Insert",
+      "region": "Type",
+      "use": "Add item",
+      "story": "Type · Add item",
+      "color": "#ffbe3d"
+    },
+    {
+      "id": 28,
+      "name": "Dash",
+      "region": "Type",
+      "use": "Remove item",
+      "story": "Type · Remove item",
+      "color": "#ffa7cc"
+    },
+    {
+      "id": 29,
+      "name": "More",
+      "region": "Type",
+      "use": "More options",
+      "story": "Type · More options",
+      "color": "#f9df83"
+    },
+    {
+      "id": 30,
+      "name": "Nib",
+      "region": "Studio",
+      "use": "Illustrator",
+      "story": "Studio · Illustrator",
+      "color": "#ff9456"
+    },
+    {
+      "id": 31,
+      "name": "Roller",
+      "region": "Studio",
+      "use": "Theme switcher",
+      "story": "Studio · Theme switcher",
+      "color": "#ffa7cc"
+    },
+    {
+      "id": 32,
+      "name": "Vector",
+      "region": "Studio",
+      "use": "Design files",
+      "story": "Studio · Design files",
+      "color": "#d6fb52"
+    },
+    {
+      "id": 33,
+      "name": "Swatch",
+      "region": "Studio",
+      "use": "Palette tool",
+      "story": "Studio · Palette tool",
+      "color": "#81e7ab"
+    },
+    {
+      "id": 34,
+      "name": "Crop",
+      "region": "Studio",
+      "use": "Image editor",
+      "story": "Studio · Image editor",
+      "color": "#ffbe3d"
+    },
+    {
+      "id": 35,
+      "name": "Frame",
+      "region": "Studio",
+      "use": "Photo gallery",
+      "story": "Studio · Photo gallery",
+      "color": "#f5eacf"
+    },
+    {
+      "id": 36,
+      "name": "Measure",
+      "region": "Studio",
+      "use": "Dimensions",
+      "story": "Studio · Dimensions",
+      "color": "#ffbe3d"
+    },
+    {
+      "id": 37,
+      "name": "Chisel",
+      "region": "Studio",
+      "use": "Typography",
+      "story": "Studio · Typography",
+      "color": "#ff6443"
+    },
+    {
+      "id": 38,
+      "name": "Pinch",
+      "region": "Studio",
+      "use": "Color picker",
+      "story": "Studio · Color picker",
+      "color": "#d5addc"
+    },
+    {
+      "id": 39,
+      "name": "Flash",
+      "region": "Studio",
+      "use": "Camera",
+      "story": "Studio · Camera",
+      "color": "#ff5972"
+    },
+    {
+      "id": 40,
+      "name": "Curve",
+      "region": "Studio",
+      "use": "Pen tool",
+      "story": "Studio · Pen tool",
+      "color": "#d6fb52"
+    },
+    {
+      "id": 41,
+      "name": "Mist",
+      "region": "Studio",
+      "use": "Street art",
+      "story": "Studio · Street art",
+      "color": "#81e7ab"
+    },
+    {
+      "id": 42,
+      "name": "Cut",
+      "region": "Studio",
+      "use": "Trim selection",
+      "story": "Studio · Trim selection",
+      "color": "#ffa7cc"
+    },
+    {
+      "id": 43,
+      "name": "Wash",
+      "region": "Studio",
+      "use": "Painting",
+      "story": "Studio · Painting",
+      "color": "#fb846f"
+    },
+    {
+      "id": 44,
+      "name": "Loom",
+      "region": "Studio",
+      "use": "Patterns",
+      "story": "Studio · Patterns",
+      "color": "#f9df83"
+    },
+    {
+      "id": 45,
+      "name": "Hush",
+      "region": "Sound",
+      "use": "Headphone mode",
+      "story": "Sound · Headphone mode",
+      "color": "#ffa7cc"
+    },
+    {
+      "id": 46,
+      "name": "Loop",
+      "region": "Sound",
+      "use": "Playlist",
+      "story": "Sound · Playlist",
+      "color": "#ff9456"
+    },
+    {
+      "id": 47,
+      "name": "Groove",
+      "region": "Sound",
+      "use": "Now playing",
+      "story": "Sound · Now playing",
+      "color": "#d6fb52"
+    },
+    {
+      "id": 48,
+      "name": "Booth",
+      "region": "Sound",
+      "use": "Radio",
+      "story": "Sound · Radio",
+      "color": "#ff5972"
+    },
+    {
+      "id": 49,
+      "name": "Beat",
+      "region": "Sound",
+      "use": "Metronome",
+      "story": "Sound · Metronome",
+      "color": "#f5eacf"
+    },
+    {
+      "id": 50,
+      "name": "Amp",
+      "region": "Sound",
+      "use": "Speaker",
+      "story": "Sound · Speaker",
+      "color": "#ffbe3d"
+    },
+    {
+      "id": 51,
+      "name": "Solo",
+      "region": "Sound",
+      "use": "Musician",
+      "story": "Sound · Musician",
+      "color": "#81e7ab"
+    },
+    {
+      "id": 52,
+      "name": "Reel",
+      "region": "Sound",
+      "use": "Podcast archive",
+      "story": "Sound · Podcast archive",
+      "color": "#ff6443"
+    },
+    {
+      "id": 53,
+      "name": "Fader",
+      "region": "Sound",
+      "use": "Audio settings",
+      "story": "Sound · Audio settings",
+      "color": "#d5addc"
+    },
+    {
+      "id": 54,
+      "name": "Take",
+      "region": "Sound",
+      "use": "Voice memo",
+      "story": "Sound · Voice memo",
+      "color": "#e1c99a"
+    },
+    {
+      "id": 55,
+      "name": "Keys",
+      "region": "Sound",
+      "use": "Composer",
+      "story": "Sound · Composer",
+      "color": "#f5eacf"
+    },
+    {
+      "id": 56,
+      "name": "Crate",
+      "region": "Sound",
+      "use": "Album collection",
+      "story": "Sound · Album collection",
+      "color": "#fb846f"
+    },
+    {
+      "id": 57,
+      "name": "Wave",
+      "region": "Sound",
+      "use": "Audio levels",
+      "story": "Sound · Audio levels",
+      "color": "#d6fb52"
+    },
+    {
+      "id": 58,
+      "name": "Cue",
+      "region": "Sound",
+      "use": "Play clip",
+      "story": "Sound · Play clip",
+      "color": "#ffbe3d"
+    },
+    {
+      "id": 59,
+      "name": "Broadcast",
+      "region": "Sound",
+      "use": "Live stream",
+      "story": "Sound · Live stream",
+      "color": "#81e7ab"
+    },
+    {
+      "id": 60,
+      "name": "Dotcom",
+      "region": "Hardware",
+      "use": "Developer avatar",
+      "story": "Hardware · Developer avatar",
+      "color": "#d6fb52"
+    },
+    {
+      "id": 61,
+      "name": "Pocket",
+      "region": "Hardware",
+      "use": "Mobile apps",
+      "story": "Hardware · Mobile apps",
+      "color": "#ffa7cc"
+    },
+    {
+      "id": 62,
+      "name": "Arcade",
+      "region": "Hardware",
+      "use": "Game project",
+      "story": "Hardware · Game project",
+      "color": "#81e7ab"
+    },
+    {
+      "id": 63,
+      "name": "Click",
+      "region": "Hardware",
+      "use": "Input device",
+      "story": "Hardware · Input device",
+      "color": "#f5eacf"
+    },
+    {
+      "id": 64,
+      "name": "Shift",
+      "region": "Hardware",
+      "use": "Shortcut",
+      "story": "Hardware · Shortcut",
+      "color": "#ffbe3d"
+    },
+    {
+      "id": 65,
+      "name": "Cache",
+      "region": "Hardware",
+      "use": "Save draft",
+      "story": "Hardware · Save draft",
+      "color": "#ff6443"
+    },
+    {
+      "id": 66,
+      "name": "Chip",
+      "region": "Hardware",
+      "use": "Processor",
+      "story": "Hardware · Processor",
+      "color": "#d5addc"
+    },
+    {
+      "id": 67,
+      "name": "Cable",
+      "region": "Hardware",
+      "use": "Integration",
+      "story": "Hardware · Integration",
+      "color": "#fb846f"
+    },
+    {
+      "id": 68,
+      "name": "Beam",
+      "region": "Hardware",
+      "use": "Display",
+      "story": "Hardware · Display",
+      "color": "#81e7ab"
+    },
+    {
+      "id": 69,
+      "name": "Battery",
+      "region": "Hardware",
+      "use": "Power status",
+      "story": "Hardware · Power status",
+      "color": "#d6fb52"
+    },
+    {
+      "id": 70,
+      "name": "Rack",
+      "region": "Hardware",
+      "use": "Hosting",
+      "story": "Hardware · Hosting",
+      "color": "#f9df83"
+    },
+    {
+      "id": 71,
+      "name": "Lens",
+      "region": "Hardware",
+      "use": "Video call",
+      "story": "Hardware · Video call",
+      "color": "#ff5972"
+    },
+    {
+      "id": 72,
+      "name": "Print",
+      "region": "Hardware",
+      "use": "Print page",
+      "story": "Hardware · Print page",
+      "color": "#f5eacf"
+    },
+    {
+      "id": 73,
+      "name": "Pad",
+      "region": "Hardware",
+      "use": "Numeric input",
+      "story": "Hardware · Numeric input",
+      "color": "#ff9456"
+    },
+    {
+      "id": 74,
+      "name": "Signal",
+      "region": "Hardware",
+      "use": "Wi-Fi",
+      "story": "Hardware · Wi-Fi",
+      "color": "#ffa7cc"
+    },
+    {
+      "id": 75,
+      "name": "Folio",
+      "region": "Paper",
+      "use": "Project folder",
+      "story": "Paper · Project folder",
+      "color": "#ffbe3d"
+    },
+    {
+      "id": 76,
+      "name": "Index",
+      "region": "Paper",
+      "use": "Table of contents",
+      "story": "Paper · Table of contents",
+      "color": "#81e7ab"
+    },
+    {
+      "id": 77,
+      "name": "Letter",
+      "region": "Paper",
+      "use": "Newsletter",
+      "story": "Paper · Newsletter",
+      "color": "#f5eacf"
+    },
+    {
+      "id": 78,
+      "name": "Scribe",
+      "region": "Paper",
+      "use": "Writing",
+      "story": "Paper · Writing",
+      "color": "#ff6443"
+    },
+    {
+      "id": 79,
+      "name": "Edition",
+      "region": "Paper",
+      "use": "Latest article",
+      "story": "Paper · Latest article",
+      "color": "#ffa7cc"
+    },
+    {
+      "id": 80,
+      "name": "Spine",
+      "region": "Paper",
+      "use": "Book review",
+      "story": "Paper · Book review",
+      "color": "#d5addc"
+    },
+    {
+      "id": 81,
+      "name": "Leaflet",
+      "region": "Paper",
+      "use": "Brochure",
+      "story": "Paper · Brochure",
+      "color": "#d6fb52"
+    },
+    {
+      "id": 82,
+      "name": "Tab",
+      "region": "Paper",
+      "use": "New tab",
+      "story": "Paper · New tab",
+      "color": "#ff9456"
+    },
+    {
+      "id": 83,
+      "name": "Scroll",
+      "region": "Paper",
+      "use": "Reading history",
+      "story": "Paper · Reading history",
+      "color": "#e1c99a"
+    },
+    {
+      "id": 84,
+      "name": "Date",
+      "region": "Paper",
+      "use": "Booking calendar",
+      "story": "Paper · Booking calendar",
+      "color": "#ff5972"
+    },
+    {
+      "id": 85,
+      "name": "Clip",
+      "region": "Paper",
+      "use": "Attachment",
+      "story": "Paper · Attachment",
+      "color": "#f9df83"
+    },
+    {
+      "id": 86,
+      "name": "Copy",
+      "region": "Paper",
+      "use": "Copy link",
+      "story": "Paper · Copy link",
+      "color": "#b1e3c1"
+    },
+    {
+      "id": 87,
+      "name": "Memo",
+      "region": "Paper",
+      "use": "Sticky note",
+      "story": "Paper · Sticky note",
+      "color": "#ffbe3d"
+    },
+    {
+      "id": 88,
+      "name": "Box",
+      "region": "Paper",
+      "use": "Archive",
+      "story": "Paper · Archive",
+      "color": "#ccac92"
+    },
+    {
+      "id": 89,
+      "name": "Draft",
+      "region": "Paper",
+      "use": "Edit document",
+      "story": "Paper · Edit document",
+      "color": "#fb846f"
+    },
+    {
+      "id": 90,
+      "name": "North",
+      "region": "Directions",
+      "use": "Orientation",
+      "story": "Directions · Orientation",
+      "color": "#ff5972"
+    },
+    {
+      "id": 91,
+      "name": "Route",
+      "region": "Directions",
+      "use": "Itinerary",
+      "story": "Directions · Itinerary",
+      "color": "#81e7ab"
+    },
+    {
+      "id": 92,
+      "name": "Marker",
+      "region": "Directions",
+      "use": "Location",
+      "story": "Directions · Location",
+      "color": "#ff6443"
+    },
+    {
+      "id": 93,
+      "name": "Home",
+      "region": "Directions",
+      "use": "Homepage",
+      "story": "Directions · Homepage",
+      "color": "#ffbe3d"
+    },
+    {
+      "id": 94,
+      "name": "Portal",
+      "region": "Directions",
+      "use": "External link",
+      "story": "Directions · External link",
+      "color": "#ffa7cc"
+    },
+    {
+      "id": 95,
+      "name": "Turn",
+      "region": "Directions",
+      "use": "Undo",
+      "story": "Directions · Undo",
+      "color": "#d6fb52"
+    },
+    {
+      "id": 96,
+      "name": "Rise",
+      "region": "Directions",
+      "use": "Back to top",
+      "story": "Directions · Back to top",
+      "color": "#ff9456"
+    },
+    {
+      "id": 97,
+      "name": "Fetch",
+      "region": "Directions",
+      "use": "Download",
+      "story": "Directions · Download",
+      "color": "#d5addc"
+    },
+    {
+      "id": 98,
+      "name": "Fork",
+      "region": "Directions",
+      "use": "Choose path",
+      "story": "Directions · Choose path",
+      "color": "#f5eacf"
+    },
+    {
+      "id": 99,
+      "name": "Flag",
+      "region": "Directions",
+      "use": "Milestone",
+      "story": "Directions · Milestone",
+      "color": "#ff5972"
+    },
+    {
+      "id": 100,
+      "name": "Globe",
+      "region": "Directions",
+      "use": "Language",
+      "story": "Directions · Language",
+      "color": "#81e7ab"
+    },
+    {
+      "id": 101,
+      "name": "Sweep",
+      "region": "Directions",
+      "use": "Discover",
+      "story": "Directions · Discover",
+      "color": "#f9df83"
+    },
+    {
+      "id": 102,
+      "name": "Ladder",
+      "region": "Directions",
+      "use": "Progress",
+      "story": "Directions · Progress",
+      "color": "#d6fb52"
+    },
+    {
+      "id": 103,
+      "name": "Bridge",
+      "region": "Directions",
+      "use": "Connect",
+      "story": "Directions · Connect",
+      "color": "#fb846f"
+    },
+    {
+      "id": 104,
+      "name": "Exit",
+      "region": "Directions",
+      "use": "Sign out",
+      "story": "Directions · Sign out",
+      "color": "#e1c99a"
+    },
+    {
+      "id": 105,
+      "name": "Muse",
+      "region": "Faces",
+      "use": "Creative profile",
+      "story": "Faces · Creative profile",
+      "color": "#ffa7cc"
+    },
+    {
+      "id": 106,
+      "name": "Page",
+      "region": "Faces",
+      "use": "Writer profile",
+      "story": "Faces · Writer profile",
+      "color": "#e1c99a"
+    },
+    {
+      "id": 107,
+      "name": "Pilot",
+      "region": "Faces",
+      "use": "Founder profile",
+      "story": "Faces · Founder profile",
+      "color": "#ff9456"
+    },
+    {
+      "id": 108,
+      "name": "Vibe",
+      "region": "Faces",
+      "use": "Music curator",
+      "story": "Faces · Music curator",
+      "color": "#d5addc"
+    },
+    {
+      "id": 109,
+      "name": "Noon",
+      "region": "Faces",
+      "use": "Community host",
+      "story": "Faces · Community host",
+      "color": "#ffbe3d"
+    },
+    {
+      "id": 110,
+      "name": "Pixel",
+      "region": "Faces",
+      "use": "Game designer",
+      "story": "Faces · Game designer",
+      "color": "#d6fb52"
+    },
+    {
+      "id": 111,
+      "name": "Nova",
+      "region": "Faces",
+      "use": "Creator profile",
+      "story": "Faces · Creator profile",
+      "color": "#ff5972"
+    },
+    {
+      "id": 112,
+      "name": "Lux",
+      "region": "Faces",
+      "use": "Photographer",
+      "story": "Faces · Photographer",
+      "color": "#f5eacf"
+    },
+    {
+      "id": 113,
+      "name": "Pace",
+      "region": "Faces",
+      "use": "Coach profile",
+      "story": "Faces · Coach profile",
+      "color": "#81e7ab"
+    },
+    {
+      "id": 114,
+      "name": "Mira",
+      "region": "Faces",
+      "use": "Reviewer",
+      "story": "Faces · Reviewer",
+      "color": "#fb846f"
+    },
+    {
+      "id": 115,
+      "name": "Rue",
+      "region": "Faces",
+      "use": "Editor profile",
+      "story": "Faces · Editor profile",
+      "color": "#ccac92"
+    },
+    {
+      "id": 116,
+      "name": "Lark",
+      "region": "Faces",
+      "use": "Speaker profile",
+      "story": "Faces · Speaker profile",
+      "color": "#f9df83"
+    },
+    {
+      "id": 117,
+      "name": "Tess",
+      "region": "Faces",
+      "use": "Product designer",
+      "story": "Faces · Product designer",
+      "color": "#b1e3c1"
+    },
+    {
+      "id": 118,
+      "name": "Ivy",
+      "region": "Faces",
+      "use": "Mentor profile",
+      "story": "Faces · Mentor profile",
+      "color": "#bbcf65"
+    },
+    {
+      "id": 119,
+      "name": "Neo",
+      "region": "Faces",
+      "use": "Developer profile",
+      "story": "Faces · Developer profile",
+      "color": "#ff6443"
+    },
+    {
+      "id": 120,
+      "name": "Iris",
+      "region": "Emblems",
+      "use": "Studio logo",
+      "story": "Emblems · Studio logo",
+      "color": "#d6fb52"
+    },
+    {
+      "id": 121,
+      "name": "Orbit",
+      "region": "Emblems",
+      "use": "Research lab",
+      "story": "Emblems · Research lab",
+      "color": "#ffa7cc"
+    },
+    {
+      "id": 122,
+      "name": "Plex",
+      "region": "Emblems",
+      "use": "Collective",
+      "story": "Emblems · Collective",
+      "color": "#ff9456"
+    },
+    {
+      "id": 123,
+      "name": "Spool",
+      "region": "Emblems",
+      "use": "Thread",
+      "story": "Emblems · Thread",
+      "color": "#ff5972"
+    },
+    {
+      "id": 124,
+      "name": "Grid",
+      "region": "Emblems",
+      "use": "Project grid",
+      "story": "Emblems · Project grid",
+      "color": "#81e7ab"
+    },
+    {
+      "id": 125,
+      "name": "Fuse",
+      "region": "Emblems",
+      "use": "Creative coding",
+      "story": "Emblems · Creative coding",
+      "color": "#ff6443"
+    },
+    {
+      "id": 126,
+      "name": "Knot",
+      "region": "Emblems",
+      "use": "Partnership",
+      "story": "Emblems · Partnership",
+      "color": "#d5addc"
+    },
+    {
+      "id": 127,
+      "name": "Prism",
+      "region": "Emblems",
+      "use": "Art direction",
+      "story": "Emblems · Art direction",
+      "color": "#ffbe3d"
+    },
+    {
+      "id": 128,
+      "name": "Ripple",
+      "region": "Emblems",
+      "use": "Meditation",
+      "story": "Emblems · Meditation",
+      "color": "#b1e3c1"
+    },
+    {
+      "id": 129,
+      "name": "Twist",
+      "region": "Emblems",
+      "use": "Brand designer",
+      "story": "Emblems · Brand designer",
+      "color": "#f5eacf"
+    },
+    {
+      "id": 130,
+      "name": "Plume",
+      "region": "Emblems",
+      "use": "Editorial logo",
+      "story": "Emblems · Editorial logo",
+      "color": "#ffa7cc"
+    },
+    {
+      "id": 131,
+      "name": "Mosaic",
+      "region": "Emblems",
+      "use": "Community",
+      "story": "Emblems · Community",
+      "color": "#d6fb52"
+    },
+    {
+      "id": 132,
+      "name": "Vault",
+      "region": "Emblems",
+      "use": "Private project",
+      "story": "Emblems · Private project",
+      "color": "#fb846f"
+    },
+    {
+      "id": 133,
+      "name": "Crest",
+      "region": "Emblems",
+      "use": "Featured work",
+      "story": "Emblems · Featured work",
+      "color": "#f9df83"
+    },
+    {
+      "id": 134,
+      "name": "Bloom",
+      "region": "Emblems",
+      "use": "Growth",
+      "story": "Emblems · Growth",
+      "color": "#ff5972"
+    },
+    {
+      "id": 135,
+      "name": "Laurel",
+      "region": "Rewards",
+      "use": "Award",
+      "story": "Rewards · Award",
+      "color": "#ffbe3d"
+    },
+    {
+      "id": 136,
+      "name": "Seal",
+      "region": "Rewards",
+      "use": "Verified",
+      "story": "Rewards · Verified",
+      "color": "#81e7ab"
+    },
+    {
+      "id": 137,
+      "name": "Prize",
+      "region": "Rewards",
+      "use": "Giveaway",
+      "story": "Rewards · Giveaway",
+      "color": "#ffa7cc"
+    },
+    {
+      "id": 138,
+      "name": "Crown",
+      "region": "Rewards",
+      "use": "Premium tier",
+      "story": "Rewards · Premium tier",
+      "color": "#f9df83"
+    },
+    {
+      "id": 139,
+      "name": "Medal",
+      "region": "Rewards",
+      "use": "Achievement",
+      "story": "Rewards · Achievement",
+      "color": "#ff6443"
+    },
+    {
+      "id": 140,
+      "name": "Bolt",
+      "region": "Rewards",
+      "use": "Fast delivery",
+      "story": "Rewards · Fast delivery",
+      "color": "#d6fb52"
+    },
+    {
+      "id": 141,
+      "name": "Spark",
+      "region": "Rewards",
+      "use": "New feature",
+      "story": "Rewards · New feature",
+      "color": "#d5addc"
+    },
+    {
+      "id": 142,
+      "name": "Token",
+      "region": "Rewards",
+      "use": "Credits",
+      "story": "Rewards · Credits",
+      "color": "#ff9456"
+    },
+    {
+      "id": 143,
+      "name": "Pass",
+      "region": "Rewards",
+      "use": "Event ticket",
+      "story": "Rewards · Event ticket",
+      "color": "#ff5972"
+    },
+    {
+      "id": 144,
+      "name": "Gift",
+      "region": "Rewards",
+      "use": "Thank you",
+      "story": "Rewards · Thank you",
+      "color": "#fb846f"
+    },
+    {
+      "id": 145,
+      "name": "Tag",
+      "region": "Rewards",
+      "use": "Price",
+      "story": "Rewards · Price",
+      "color": "#f5eacf"
+    },
+    {
+      "id": 146,
+      "name": "Bag",
+      "region": "Rewards",
+      "use": "Shop",
+      "story": "Rewards · Shop",
+      "color": "#ffbe3d"
+    },
+    {
+      "id": 147,
+      "name": "Cart",
+      "region": "Rewards",
+      "use": "Checkout",
+      "story": "Rewards · Checkout",
+      "color": "#b1e3c1"
+    },
+    {
+      "id": 148,
+      "name": "Tip",
+      "region": "Rewards",
+      "use": "Support a creator",
+      "story": "Rewards · Support a creator",
+      "color": "#ffa7cc"
+    },
+    {
+      "id": 149,
+      "name": "Rocket",
+      "region": "Rewards",
+      "use": "Launch",
+      "story": "Rewards · Launch",
+      "color": "#d6fb52"
+    },
+    {
+      "id": 150,
+      "name": "Hello",
+      "region": "Reactions",
+      "use": "Welcome",
+      "story": "Reactions · Welcome",
+      "color": "#d6fb52"
+    },
+    {
+      "id": 151,
+      "name": "Glee",
+      "region": "Reactions",
+      "use": "High score",
+      "story": "Reactions · High score",
+      "color": "#ffbe3d"
+    },
+    {
+      "id": 152,
+      "name": "Hmm",
+      "region": "Reactions",
+      "use": "Pending",
+      "story": "Reactions · Pending",
+      "color": "#ffa7cc"
+    },
+    {
+      "id": 153,
+      "name": "Blush",
+      "region": "Reactions",
+      "use": "Compliment",
+      "story": "Reactions · Compliment",
+      "color": "#fb846f"
+    },
+    {
+      "id": 154,
+      "name": "Wow",
+      "region": "Reactions",
+      "use": "Milestone",
+      "story": "Reactions · Milestone",
+      "color": "#81e7ab"
+    },
+    {
+      "id": 155,
+      "name": "Phew",
+      "region": "Reactions",
+      "use": "Recovery",
+      "story": "Reactions · Recovery",
+      "color": "#f5eacf"
+    },
+    {
+      "id": 156,
+      "name": "Ouch",
+      "region": "Reactions",
+      "use": "Error",
+      "story": "Reactions · Error",
+      "color": "#ff5972"
+    },
+    {
+      "id": 157,
+      "name": "Quirk",
+      "region": "Reactions",
+      "use": "Randomizer",
+      "story": "Reactions · Randomizer",
+      "color": "#d5addc"
+    },
+    {
+      "id": 158,
+      "name": "Sleepy",
+      "region": "Reactions",
+      "use": "Away",
+      "story": "Reactions · Away",
+      "color": "#f9df83"
+    },
+    {
+      "id": 159,
+      "name": "Hooray",
+      "region": "Reactions",
+      "use": "Congratulations",
+      "story": "Reactions · Congratulations",
+      "color": "#ff9456"
+    },
+    {
+      "id": 160,
+      "name": "Chill",
+      "region": "Reactions",
+      "use": "Out of office",
+      "story": "Reactions · Out of office",
+      "color": "#b1e3c1"
+    },
+    {
+      "id": 161,
+      "name": "Doubt",
+      "region": "Reactions",
+      "use": "Review needed",
+      "story": "Reactions · Review needed",
+      "color": "#e1c99a"
+    },
+    {
+      "id": 162,
+      "name": "Gasp",
+      "region": "Reactions",
+      "use": "New release",
+      "story": "Reactions · New release",
+      "color": "#ff6443"
+    },
+    {
+      "id": 163,
+      "name": "Lucky",
+      "region": "Reactions",
+      "use": "Daily draw",
+      "story": "Reactions · Daily draw",
+      "color": "#d6fb52"
+    },
+    {
+      "id": 164,
+      "name": "Flushed",
+      "region": "Reactions",
+      "use": "Rate limit",
+      "story": "Reactions · Rate limit",
+      "color": "#ffa7cc"
+    },
+    {
+      "id": 165,
+      "name": "Focus",
+      "region": "Reactions",
+      "use": "Deep work",
+      "story": "Reactions · Deep work",
+      "color": "#bbcf65"
+    },
+    {
+      "id": 166,
+      "name": "Cheers",
+      "region": "Reactions",
+      "use": "Thank you",
+      "story": "Reactions · Thank you",
+      "color": "#ffbe3d"
+    },
+    {
+      "id": 167,
+      "name": "Giggle",
+      "region": "Reactions",
+      "use": "Reaction",
+      "story": "Reactions · Reaction",
+      "color": "#ff5972"
+    },
+    {
+      "id": 168,
+      "name": "Mellow",
+      "region": "Reactions",
+      "use": "All clear",
+      "story": "Reactions · All clear",
+      "color": "#81e7ab"
+    },
+    {
+      "id": 169,
+      "name": "Puzzled",
+      "region": "Reactions",
+      "use": "Help",
+      "story": "Reactions · Help",
+      "color": "#d5addc"
+    },
+    {
+      "id": 170,
+      "name": "Shell",
+      "region": "Modules",
+      "use": "Command line",
+      "story": "Modules · Command line",
+      "color": "#d6fb52"
+    },
+    {
+      "id": 171,
+      "name": "Volt",
+      "region": "Modules",
+      "use": "Power mode",
+      "story": "Modules · Power mode",
+      "color": "#ff9456"
+    },
+    {
+      "id": 172,
+      "name": "Duet",
+      "region": "Modules",
+      "use": "Pair session",
+      "story": "Modules · Pair session",
+      "color": "#81e7ab"
+    },
+    {
+      "id": 173,
+      "name": "Ticker",
+      "region": "Modules",
+      "use": "Live market",
+      "story": "Modules · Live market",
+      "color": "#fb846f"
+    },
+    {
+      "id": 174,
+      "name": "Meter",
+      "region": "Modules",
+      "use": "Usage limit",
+      "story": "Modules · Usage limit",
+      "color": "#ffbe3d"
+    },
+    {
+      "id": 175,
+      "name": "Codec",
+      "region": "Modules",
+      "use": "Transcoding",
+      "story": "Modules · Transcoding",
+      "color": "#ffa7cc"
+    },
+    {
+      "id": 176,
+      "name": "Bot",
+      "region": "Modules",
+      "use": "Chat agent",
+      "story": "Modules · Chat agent",
+      "color": "#f5eacf"
+    },
+    {
+      "id": 177,
+      "name": "Core",
+      "region": "Modules",
+      "use": "Compute",
+      "story": "Modules · Compute",
+      "color": "#ff5972"
+    },
+    {
+      "id": 178,
+      "name": "Router",
+      "region": "Modules",
+      "use": "Network",
+      "story": "Modules · Network",
+      "color": "#b1e3c1"
+    },
+    {
+      "id": 179,
+      "name": "Modem",
+      "region": "Modules",
+      "use": "Dialing",
+      "story": "Modules · Dialing",
+      "color": "#f9df83"
+    },
+    {
+      "id": 180,
+      "name": "Badge",
+      "region": "Modules",
+      "use": "Staff profile",
+      "story": "Modules · Staff profile",
+      "color": "#d5addc"
+    },
+    {
+      "id": 181,
+      "name": "Deck",
+      "region": "Modules",
+      "use": "Slideshow",
+      "story": "Modules · Slideshow",
+      "color": "#ff6443"
+    },
+    {
+      "id": 182,
+      "name": "Dial",
+      "region": "Modules",
+      "use": "Tuning",
+      "story": "Modules · Tuning",
+      "color": "#81e7ab"
+    },
+    {
+      "id": 183,
+      "name": "Switch",
+      "region": "Modules",
+      "use": "Preferences",
+      "story": "Modules · Preferences",
+      "color": "#d6fb52"
+    },
+    {
+      "id": 184,
+      "name": "Drive",
+      "region": "Modules",
+      "use": "Cloud backup",
+      "story": "Modules · Cloud backup",
+      "color": "#e1c99a"
+    },
+    {
+      "id": 185,
+      "name": "Inbox",
+      "region": "Modules",
+      "use": "Messages",
+      "story": "Modules · Messages",
+      "color": "#ffbe3d"
+    },
+    {
+      "id": 186,
+      "name": "Patch",
+      "region": "Modules",
+      "use": "Release notes",
+      "story": "Modules · Release notes",
+      "color": "#ffa7cc"
+    },
+    {
+      "id": 187,
+      "name": "Pointer",
+      "region": "Modules",
+      "use": "Remote control",
+      "story": "Modules · Remote control",
+      "color": "#ff9456"
+    },
+    {
+      "id": 188,
+      "name": "Channel",
+      "region": "Modules",
+      "use": "Broadcasting",
+      "story": "Modules · Broadcasting",
+      "color": "#d5addc"
+    },
+    {
+      "id": 189,
+      "name": "Dock",
+      "region": "Modules",
+      "use": "Device pairing",
+      "story": "Modules · Device pairing",
+      "color": "#b1e3c1"
+    },
+    {
+      "id": 190,
+      "name": "Byte",
+      "region": "Bitmaps",
+      "use": "Developer alias",
+      "story": "Bitmaps · Developer alias",
+      "color": "#d6fb52"
+    },
+    {
+      "id": 191,
+      "name": "Wizard",
+      "region": "Bitmaps",
+      "use": "Setup wizard",
+      "story": "Bitmaps · Setup wizard",
+      "color": "#d5addc"
+    },
+    {
+      "id": 192,
+      "name": "Quest",
+      "region": "Bitmaps",
+      "use": "Quest giver",
+      "story": "Bitmaps · Quest giver",
+      "color": "#ff9456"
+    },
+    {
+      "id": 193,
+      "name": "Bop",
+      "region": "Bitmaps",
+      "use": "Playlist owner",
+      "story": "Bitmaps · Playlist owner",
+      "color": "#ffa7cc"
+    },
+    {
+      "id": 194,
+      "name": "Shade",
+      "region": "Bitmaps",
+      "use": "Private browsing",
+      "story": "Bitmaps · Private browsing",
+      "color": "#81e7ab"
+    },
+    {
+      "id": 195,
+      "name": "King",
+      "region": "Bitmaps",
+      "use": "Leaderboard",
+      "story": "Bitmaps · Leaderboard",
+      "color": "#ffbe3d"
+    },
+    {
+      "id": 196,
+      "name": "Hood",
+      "region": "Bitmaps",
+      "use": "Incognito",
+      "story": "Bitmaps · Incognito",
+      "color": "#fb846f"
+    },
+    {
+      "id": 197,
+      "name": "Coder",
+      "region": "Bitmaps",
+      "use": "Code review",
+      "story": "Bitmaps · Code review",
+      "color": "#f5eacf"
+    },
+    {
+      "id": 198,
+      "name": "Ranger",
+      "region": "Bitmaps",
+      "use": "Guide",
+      "story": "Bitmaps · Guide",
+      "color": "#bbcf65"
+    },
+    {
+      "id": 199,
+      "name": "Brush",
+      "region": "Bitmaps",
+      "use": "Pixel artist",
+      "story": "Bitmaps · Pixel artist",
+      "color": "#ff6443"
+    },
+    {
+      "id": 200,
+      "name": "Gamer",
+      "region": "Bitmaps",
+      "use": "Player one",
+      "story": "Bitmaps · Player one",
+      "color": "#ff5972"
+    },
+    {
+      "id": 201,
+      "name": "Trek",
+      "region": "Bitmaps",
+      "use": "Explorer",
+      "story": "Bitmaps · Explorer",
+      "color": "#f9df83"
+    },
+    {
+      "id": 202,
+      "name": "Junior",
+      "region": "Bitmaps",
+      "use": "New member",
+      "story": "Bitmaps · New member",
+      "color": "#b1e3c1"
+    },
+    {
+      "id": 203,
+      "name": "Chief",
+      "region": "Bitmaps",
+      "use": "Moderator",
+      "story": "Bitmaps · Moderator",
+      "color": "#ffbe3d"
+    },
+    {
+      "id": 204,
+      "name": "Cloud",
+      "region": "Bitmaps",
+      "use": "Sync profile",
+      "story": "Bitmaps · Sync profile",
+      "color": "#f5eacf"
+    },
+    {
+      "id": 205,
+      "name": "Sail",
+      "region": "Bitmaps",
+      "use": "Team captain",
+      "story": "Bitmaps · Team captain",
+      "color": "#81e7ab"
+    },
+    {
+      "id": 206,
+      "name": "Glitch",
+      "region": "Bitmaps",
+      "use": "Debug tools",
+      "story": "Bitmaps · Debug tools",
+      "color": "#ffa7cc"
+    },
+    {
+      "id": 207,
+      "name": "Latch",
+      "region": "Bitmaps",
+      "use": "Vault profile",
+      "story": "Bitmaps · Vault profile",
+      "color": "#d6fb52"
+    },
+    {
+      "id": 208,
+      "name": "Bento",
+      "region": "Bitmaps",
+      "use": "Arcade menu",
+      "story": "Bitmaps · Arcade menu",
+      "color": "#fb846f"
+    },
+    {
+      "id": 209,
+      "name": "Comet",
+      "region": "Bitmaps",
+      "use": "Speed run",
+      "story": "Bitmaps · Speed run",
+      "color": "#d5addc"
+    },
+    {
+      "id": 210,
+      "name": "Rotor",
+      "region": "Patterns",
+      "use": "Motion studio",
+      "story": "Patterns · Motion studio",
+      "color": "#ff9456"
+    },
+    {
+      "id": 211,
+      "name": "Offset",
+      "region": "Patterns",
+      "use": "Print shop",
+      "story": "Patterns · Print shop",
+      "color": "#81e7ab"
+    },
+    {
+      "id": 212,
+      "name": "Synapse",
+      "region": "Patterns",
+      "use": "Research",
+      "story": "Patterns · Research",
+      "color": "#ffa7cc"
+    },
+    {
+      "id": 213,
+      "name": "Helix",
+      "region": "Patterns",
+      "use": "Tech collective",
+      "story": "Patterns · Tech collective",
+      "color": "#d6fb52"
+    },
+    {
+      "id": 214,
+      "name": "Fold",
+      "region": "Patterns",
+      "use": "Design journal",
+      "story": "Patterns · Design journal",
+      "color": "#f5eacf"
+    },
+    {
+      "id": 215,
+      "name": "Quilt",
+      "region": "Patterns",
+      "use": "Community",
+      "story": "Patterns · Community",
+      "color": "#ff5972"
+    },
+    {
+      "id": 216,
+      "name": "Vortex",
+      "region": "Patterns",
+      "use": "Refresh",
+      "story": "Patterns · Refresh",
+      "color": "#ffbe3d"
+    },
+    {
+      "id": 217,
+      "name": "Optic",
+      "region": "Patterns",
+      "use": "Photography",
+      "story": "Patterns · Photography",
+      "color": "#d5addc"
+    },
+    {
+      "id": 218,
+      "name": "Nest",
+      "region": "Patterns",
+      "use": "Family account",
+      "story": "Patterns · Family account",
+      "color": "#b1e3c1"
+    },
+    {
+      "id": 219,
+      "name": "Chime",
+      "region": "Patterns",
+      "use": "Notification",
+      "story": "Patterns · Notification",
+      "color": "#fb846f"
+    },
+    {
+      "id": 220,
+      "name": "Knurl",
+      "region": "Patterns",
+      "use": "Prototype",
+      "story": "Patterns · Prototype",
+      "color": "#bbcf65"
+    },
+    {
+      "id": 221,
+      "name": "Delta",
+      "region": "Patterns",
+      "use": "Change log",
+      "story": "Patterns · Change log",
+      "color": "#ff6443"
+    },
+    {
+      "id": 222,
+      "name": "Woven",
+      "region": "Patterns",
+      "use": "Collaboration",
+      "story": "Patterns · Collaboration",
+      "color": "#e1c99a"
+    },
+    {
+      "id": 223,
+      "name": "Burst",
+      "region": "Patterns",
+      "use": "Featured work",
+      "story": "Patterns · Featured work",
+      "color": "#d6fb52"
+    },
+    {
+      "id": 224,
+      "name": "Halo",
+      "region": "Patterns",
+      "use": "Presence",
+      "story": "Patterns · Presence",
+      "color": "#ffa7cc"
+    },
+    {
+      "id": 225,
+      "name": "Strata",
+      "region": "Patterns",
+      "use": "Layers",
+      "story": "Patterns · Layers",
+      "color": "#81e7ab"
+    },
+    {
+      "id": 226,
+      "name": "Lattice",
+      "region": "Patterns",
+      "use": "Framework",
+      "story": "Patterns · Framework",
+      "color": "#ffbe3d"
+    },
+    {
+      "id": 227,
+      "name": "Pillar",
+      "region": "Patterns",
+      "use": "Architecture",
+      "story": "Patterns · Architecture",
+      "color": "#f5eacf"
+    },
+    {
+      "id": 228,
+      "name": "Turbine",
+      "region": "Patterns",
+      "use": "Build status",
+      "story": "Patterns · Build status",
+      "color": "#ff5972"
+    },
+    {
+      "id": 229,
+      "name": "Petal",
+      "region": "Patterns",
+      "use": "Wellbeing",
+      "story": "Patterns · Wellbeing",
+      "color": "#d5addc"
+    },
+    {
+      "id": 230,
+      "name": "Branch",
+      "region": "Workspace",
+      "use": "Version history",
+      "story": "Workspace · Version history",
+      "color": "#81e7ab"
+    },
+    {
+      "id": 231,
+      "name": "Terminal",
+      "region": "Workspace",
+      "use": "Run script",
+      "story": "Workspace · Run script",
+      "color": "#d6fb52"
+    },
+    {
+      "id": 232,
+      "name": "Braces",
+      "region": "Workspace",
+      "use": "Code example",
+      "story": "Workspace · Code example",
+      "color": "#ff5972"
+    },
+    {
+      "id": 233,
+      "name": "Beacon",
+      "region": "Workspace",
+      "use": "Service health",
+      "story": "Workspace · Service health",
+      "color": "#ff9456"
+    },
+    {
+      "id": 234,
+      "name": "Database",
+      "region": "Workspace",
+      "use": "Data storage",
+      "story": "Workspace · Data storage",
+      "color": "#d5addc"
+    },
+    {
+      "id": 235,
+      "name": "Timer",
+      "region": "Workspace",
+      "use": "Focus timer",
+      "story": "Workspace · Focus timer",
+      "color": "#ffbe3d"
+    },
+    {
+      "id": 236,
+      "name": "Shield",
+      "region": "Workspace",
+      "use": "Verified account",
+      "story": "Workspace · Verified account",
+      "color": "#b1e3c1"
+    },
+    {
+      "id": 237,
+      "name": "Key",
+      "region": "Workspace",
+      "use": "Access token",
+      "story": "Workspace · Access token",
+      "color": "#f9df83"
+    },
+    {
+      "id": 238,
+      "name": "Lock",
+      "region": "Workspace",
+      "use": "Secure area",
+      "story": "Workspace · Secure area",
+      "color": "#ffa7cc"
+    },
+    {
+      "id": 239,
+      "name": "Tools",
+      "region": "Workspace",
+      "use": "Maintenance",
+      "story": "Workspace · Maintenance",
+      "color": "#f5eacf"
+    },
+    {
+      "id": 240,
+      "name": "Cube",
+      "region": "Workspace",
+      "use": "Package",
+      "story": "Workspace · Package",
+      "color": "#fb846f"
+    },
+    {
+      "id": 241,
+      "name": "Link",
+      "region": "Workspace",
+      "use": "Copy link",
+      "story": "Workspace · Copy link",
+      "color": "#d6fb52"
+    },
+    {
+      "id": 242,
+      "name": "Chart",
+      "region": "Workspace",
+      "use": "Analytics",
+      "story": "Workspace · Analytics",
+      "color": "#bbcf65"
+    },
+    {
+      "id": 243,
+      "name": "Ticket",
+      "region": "Workspace",
+      "use": "Support",
+      "story": "Workspace · Support",
+      "color": "#ff5972"
+    },
+    {
+      "id": 244,
+      "name": "Compass",
+      "region": "Workspace",
+      "use": "Discover",
+      "story": "Workspace · Discover",
+      "color": "#81e7ab"
+    },
+    {
+      "id": 245,
+      "name": "Wallet",
+      "region": "Workspace",
+      "use": "Checkout",
+      "story": "Workspace · Checkout",
+      "color": "#ff9456"
+    },
+    {
+      "id": 246,
+      "name": "Bell",
+      "region": "Workspace",
+      "use": "Alerts",
+      "story": "Workspace · Alerts",
+      "color": "#ffbe3d"
+    },
+    {
+      "id": 247,
+      "name": "Filter",
+      "region": "Workspace",
+      "use": "Filter results",
+      "story": "Workspace · Filter results",
+      "color": "#ffa7cc"
+    },
+    {
+      "id": 248,
+      "name": "Bin",
+      "region": "Workspace",
+      "use": "Delete",
+      "story": "Workspace · Delete",
+      "color": "#e1c99a"
+    },
+    {
+      "id": 249,
+      "name": "Mug",
+      "region": "Workspace",
+      "use": "Coffee break",
+      "story": "Workspace · Coffee break",
+      "color": "#f5eacf"
+    },
+    {
+      "id": 250,
+      "name": "Satin",
+      "region": "Prisms",
+      "use": "Creative studio",
+      "story": "Prisms · Creative studio",
+      "color": "#ec66bc"
+    },
+    {
+      "id": 251,
+      "name": "Fluorite",
+      "region": "Prisms",
+      "use": "Color tools",
+      "story": "Prisms · Color tools",
+      "color": "#61ecff"
+    },
+    {
+      "id": 252,
+      "name": "Flux",
+      "region": "Prisms",
+      "use": "Live stream",
+      "story": "Prisms · Live stream",
+      "color": "#ff5036"
+    },
+    {
+      "id": 253,
+      "name": "Ion",
+      "region": "Prisms",
+      "use": "Energy tracker",
+      "story": "Prisms · Energy tracker",
+      "color": "#cfff43"
+    },
+    {
+      "id": 254,
+      "name": "Sonar",
+      "region": "Prisms",
+      "use": "Podcast cover",
+      "story": "Prisms · Podcast cover",
+      "color": "#986bff"
+    },
+    {
+      "id": 255,
+      "name": "Reef",
+      "region": "Prisms",
+      "use": "Wellness app",
+      "story": "Prisms · Wellness app",
+      "color": "#31f3bf"
+    },
+    {
+      "id": 256,
+      "name": "Vinyl",
+      "region": "Prisms",
+      "use": "Album cover",
+      "story": "Prisms · Album cover",
+      "color": "#ff877b"
+    },
+    {
+      "id": 257,
+      "name": "Trefoil",
+      "region": "Prisms",
+      "use": "Collective",
+      "story": "Prisms · Collective",
+      "color": "#ffba36"
+    },
+    {
+      "id": 258,
+      "name": "Lumen",
+      "region": "Prisms",
+      "use": "Light mode",
+      "story": "Prisms · Light mode",
+      "color": "#fbec92"
+    },
+    {
+      "id": 259,
+      "name": "Eddy",
+      "region": "Prisms",
+      "use": "Sync engine",
+      "story": "Prisms · Sync engine",
+      "color": "#96baff"
+    },
+    {
+      "id": 260,
+      "name": "Silk",
+      "region": "Prisms",
+      "use": "Textile label",
+      "story": "Prisms · Textile label",
+      "color": "#ffacc8"
+    },
+    {
+      "id": 261,
+      "name": "Tidal",
+      "region": "Prisms",
+      "use": "Ocean monitoring",
+      "story": "Prisms · Ocean monitoring",
+      "color": "#16dfef"
+    },
+    {
+      "id": 262,
+      "name": "Aster",
+      "region": "Prisms",
+      "use": "Featured work",
+      "story": "Prisms · Featured work",
+      "color": "#ff9742"
+    },
+    {
+      "id": 263,
+      "name": "Axon",
+      "region": "Prisms",
+      "use": "Research lab",
+      "story": "Prisms · Research lab",
+      "color": "#ac7cff"
+    },
+    {
+      "id": 264,
+      "name": "Glint",
+      "region": "Prisms",
+      "use": "Highlight",
+      "story": "Prisms · Highlight",
+      "color": "#bdffa6"
+    },
+    {
+      "id": 265,
+      "name": "Phase",
+      "region": "Prisms",
+      "use": "Focus session",
+      "story": "Prisms · Focus session",
+      "color": "#9d98ff"
+    },
+    {
+      "id": 266,
+      "name": "Caldera",
+      "region": "Prisms",
+      "use": "Activity heatmap",
+      "story": "Prisms · Activity heatmap",
+      "color": "#ff6041"
+    },
+    {
+      "id": 267,
+      "name": "Orbitals",
+      "region": "Prisms",
+      "use": "Science profile",
+      "story": "Prisms · Science profile",
+      "color": "#7effdd"
+    },
+    {
+      "id": 268,
+      "name": "Hertz",
+      "region": "Prisms",
+      "use": "Sound design",
+      "story": "Prisms · Sound design",
+      "color": "#f4ff63"
+    },
+    {
+      "id": 269,
+      "name": "Velvet",
+      "region": "Prisms",
+      "use": "Artist avatar",
+      "story": "Prisms · Artist avatar",
+      "color": "#ff72ec"
+    },
+    {
+      "id": 270,
+      "name": "Command",
+      "region": "Keycaps",
+      "use": "Command palette",
+      "story": "Keycaps · Command palette",
+      "color": "#d6fb52"
+    },
+    {
+      "id": 271,
+      "name": "Return",
+      "region": "Keycaps",
+      "use": "Submit",
+      "story": "Keycaps · Submit",
+      "color": "#81e7ab"
+    },
+    {
+      "id": 272,
+      "name": "Eject",
+      "region": "Keycaps",
+      "use": "Disconnect drive",
+      "story": "Keycaps · Disconnect drive",
+      "color": "#ffa7cc"
+    },
+    {
+      "id": 273,
+      "name": "ShiftKey",
+      "region": "Keycaps",
+      "use": "Keyboard shortcut",
+      "story": "Keycaps · Keyboard shortcut",
+      "color": "#ffbe3d"
+    },
+    {
+      "id": 274,
+      "name": "Spacebar",
+      "region": "Keycaps",
+      "use": "Pause playback",
+      "story": "Keycaps · Pause playback",
+      "color": "#d5addc"
+    },
+    {
+      "id": 275,
+      "name": "Tabulate",
+      "region": "Keycaps",
+      "use": "Next field",
+      "story": "Keycaps · Next field",
+      "color": "#ff5972"
+    },
+    {
+      "id": 276,
+      "name": "Escape",
+      "region": "Keycaps",
+      "use": "Close overlay",
+      "story": "Keycaps · Close overlay",
+      "color": "#ff6443"
+    },
+    {
+      "id": 277,
+      "name": "Option",
+      "region": "Keycaps",
+      "use": "Alternate action",
+      "story": "Keycaps · Alternate action",
+      "color": "#bbcf65"
+    },
+    {
+      "id": 278,
+      "name": "Erase",
+      "region": "Keycaps",
+      "use": "Clear text",
+      "story": "Keycaps · Clear text",
+      "color": "#ff9456"
+    },
+    {
+      "id": 279,
+      "name": "Caps",
+      "region": "Keycaps",
+      "use": "Caps lock",
+      "story": "Keycaps · Caps lock",
+      "color": "#f5eacf"
+    },
+    {
+      "id": 280,
+      "name": "Hotkey",
+      "region": "Keycaps",
+      "use": "Favorite shortcut",
+      "story": "Keycaps · Favorite shortcut",
+      "color": "#fb846f"
+    },
+    {
+      "id": 281,
+      "name": "Unmute",
+      "region": "Keycaps",
+      "use": "Turn on audio",
+      "story": "Keycaps · Turn on audio",
+      "color": "#b1e3c1"
+    },
+    {
+      "id": 282,
+      "name": "Rewind",
+      "region": "Keycaps",
+      "use": "Skip backward",
+      "story": "Keycaps · Skip backward",
+      "color": "#f9df83"
+    },
+    {
+      "id": 283,
+      "name": "Capture",
+      "region": "Keycaps",
+      "use": "Take screenshot",
+      "story": "Keycaps · Take screenshot",
+      "color": "#e1c99a"
+    },
+    {
+      "id": 284,
+      "name": "Compose",
+      "region": "Keycaps",
+      "use": "Create document",
+      "story": "Keycaps · Create document",
+      "color": "#ffa7cc"
+    },
+    {
+      "id": 285,
+      "name": "Beaconhill",
+      "region": "Postcards",
+      "use": "Coastal guide",
+      "story": "Postcards · Coastal guide",
+      "color": "#ff9363"
+    },
+    {
+      "id": 286,
+      "name": "Summit",
+      "region": "Postcards",
+      "use": "Mountain trail",
+      "story": "Postcards · Mountain trail",
+      "color": "#7bd8ff"
+    },
+    {
+      "id": 287,
+      "name": "Mirage",
+      "region": "Postcards",
+      "use": "Desert retreat",
+      "story": "Postcards · Desert retreat",
+      "color": "#ffcd6d"
+    },
+    {
+      "id": 288,
+      "name": "Fjord",
+      "region": "Postcards",
+      "use": "Sailing club",
+      "story": "Postcards · Sailing club",
+      "color": "#6af3d2"
+    },
+    {
+      "id": 289,
+      "name": "Metro",
+      "region": "Postcards",
+      "use": "City guide",
+      "story": "Postcards · City guide",
+      "color": "#f8a5ce"
+    },
+    {
+      "id": 290,
+      "name": "Oasis",
+      "region": "Postcards",
+      "use": "Travel journal",
+      "story": "Postcards · Travel journal",
+      "color": "#ffd978"
+    },
+    {
+      "id": 291,
+      "name": "Liftoff",
+      "region": "Postcards",
+      "use": "Launch day",
+      "story": "Postcards · Launch day",
+      "color": "#9790ff"
+    },
+    {
+      "id": 292,
+      "name": "Tundra",
+      "region": "Postcards",
+      "use": "Winter holiday",
+      "story": "Postcards · Winter holiday",
+      "color": "#b4edff"
+    },
+    {
+      "id": 293,
+      "name": "Mesa",
+      "region": "Postcards",
+      "use": "National park",
+      "story": "Postcards · National park",
+      "color": "#ff8c4e"
+    },
+    {
+      "id": 294,
+      "name": "Crossing",
+      "region": "Postcards",
+      "use": "Community bridge",
+      "story": "Postcards · Community bridge",
+      "color": "#c8d6ff"
+    },
+    {
+      "id": 295,
+      "name": "Breeze",
+      "region": "Postcards",
+      "use": "Wind power",
+      "story": "Postcards · Wind power",
+      "color": "#9fe8e6"
+    },
+    {
+      "id": 296,
+      "name": "Haven",
+      "region": "Postcards",
+      "use": "Weekend cabin",
+      "story": "Postcards · Weekend cabin",
+      "color": "#ffc590"
+    },
+    {
+      "id": 297,
+      "name": "BlueMoon",
+      "region": "Postcards",
+      "use": "Night sky",
+      "story": "Postcards · Night sky",
+      "color": "#8070ef"
+    },
+    {
+      "id": 298,
+      "name": "Highlands",
+      "region": "Postcards",
+      "use": "Outdoor camp",
+      "story": "Postcards · Outdoor camp",
+      "color": "#bedd76"
+    },
+    {
+      "id": 299,
+      "name": "Sundown",
+      "region": "Postcards",
+      "use": "Evening radio",
+      "story": "Postcards · Evening radio",
+      "color": "#ff78a0"
+    }
+  ]
+}

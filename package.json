@@ -1,0 +1,76 @@
+{
+  "name": "@akshittiwarii/blinkkin",
+  "version": "0.6.0",
+  "description": "Interactive SVG marks for portfolio identities, buttons and interface states.",
+  "type": "module",
+  "exports": {
+    ".": {
+      "types": "./blinkkin.d.mts",
+      "import": "./blinkkin.mjs",
+      "default": "./blinkkin.mjs"
+    },
+    "./svg/*": "./svg/*",
+    "./catalog.json": "./catalog.json",
+    "./react": {
+      "types": "./react.d.mts",
+      "import": "./react.mjs",
+      "default": "./react.mjs"
+    },
+    "./server": {
+      "types": "./server.d.mts",
+      "import": "./server.mjs",
+      "default": "./server.mjs"
+    },
+    "./*": {
+      "types": "./packs/*.d.mts",
+      "import": "./packs/*.mjs",
+      "default": "./packs/*.mjs"
+    }
+  },
+  "main": "./blinkkin.mjs",
+  "types": "./blinkkin.d.mts",
+  "files": [
+    "blinkkin.mjs",
+    "blinkkin.d.mts",
+    "catalog.json",
+    "svg/",
+    "react.mjs",
+    "react.d.mts",
+    "server.mjs",
+    "server.d.mts",
+    "avatar.mjs",
+    "packs/",
+    "AI-GUIDE.md"
+  ],
+  "sideEffects": false,
+  "author": "akshittiwarii",
+  "license": "UNLICENSED",
+  "scripts": {
+    "test": "node --test library.test.mjs react.test.mjs"
+  },
+  "keywords": [
+    "animated-svg",
+    "avatars",
+    "icons",
+    "motion",
+    "portfolio",
+    "blinkkin",
+    "react",
+    "nextjs"
+  ],
+  "devDependencies": {
+    "@types/react": "^19.3.4",
+    "linkedom": "^0.18.12",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "typescript": "^5.9.3"
+  },
+  "peerDependencies": {
+    "react": "^18.2.0 || ^19.0.0"
+  },
+  "peerDependenciesMeta": {
+    "react": {
+      "optional": true
+    }
+  }
+}

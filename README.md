@@ -1,27 +1,19 @@
+[![Blinkkin, 300 animated SVG avatars and icons](.github/blinkkin.png)](https://blinkkin.devs.dev/)
+
 # Blinkkin
 
-300 animated marks by @akshittiwarii for portfolio mastheads, action buttons and live feedback. Each mark comes in four silhouettes, with twelve states and a still option.
+Give a profile a face that follows the cursor. Let a send button celebrate when the message lands. Pick from **300 animated SVGs** in 20 collections, each with 12 states and four silhouettes.
 
-[Browse all 300 SVG files](svg/)
+**[Explore the library](https://blinkkin.devs.dev/library/) · [Try the playground](https://blinkkin.devs.dev/docs/) · [npm](https://www.npmjs.com/package/blinkkin) · [AI integration guide](AI-GUIDE.md)**
 
-![Pivot](svg/pivot.svg) ![Ribbon](svg/ribbon.svg) ![Tandem](svg/tandem.svg) ![Echo](svg/echo.svg) ![Facet](svg/facet.svg)
-
-Copy any file from the svg folder into your project. Each file plays the idle animation without JavaScript.
-
-~~~html
-<img src="/svg/pivot.svg" width="48" height="48" alt="Pivot">
-~~~
-
-## React quick start
-
-Install the tarball from the Blinkkin docs. If you downloaded it to the project directory, run:
+## Get started
 
 ~~~sh
-npm install ./akshittiwarii-blinkkin-0.6.0.tgz
+npm install blinkkin
 ~~~
 
 ~~~tsx
-import { FacesAvatar, FacesAvatarGroup } from "@akshittiwarii/blinkkin/faces"
+import { FacesAvatar, FacesAvatarGroup } from "blinkkin/faces"
 
 export function Profile() {
   return <FacesAvatar name="Maria Mitchell" size={56} interactive />
@@ -36,15 +28,47 @@ React 18.2 or 19 is a peer for the React entry points. No provider or stylesheet
 
 | Import | Use |
 | --- | --- |
-| @akshittiwarii/blinkkin/react | Avatar and AvatarGroup across the catalog |
-| @akshittiwarii/blinkkin/server | Avatar rendered as a picture with a reduced-motion fallback |
-| @akshittiwarii/blinkkin | The framework-independent SVG renderer and DOM controller |
+| blinkkin/react | Avatar and AvatarGroup across the catalog |
+| blinkkin/server | Avatar rendered as a picture with a reduced-motion fallback |
+| blinkkin | The framework-independent SVG renderer and DOM controller |
 
-All 20 collection entry points share the renderer. For example, use PostcardsAvatar from @akshittiwarii/blinkkin/postcards or KeycapsAvatar from @akshittiwarii/blinkkin/keycaps. Find the full list in catalog.json. Collection paths restrict design selection. Their bundles still include the shared artwork engine.
+All 20 collection entry points share the renderer. For example, use PostcardsAvatar from blinkkin/postcards or KeycapsAvatar from blinkkin/keycaps. Find the full list in catalog.json. Collection paths restrict design selection. Their bundles still include the shared artwork engine.
 
 Pass avatar="Mira" to pin a Faces design or name to choose within the collection. Set interactive for gaze tracking, motion="hover" for motion on hover, src for a profile photo with SVG fallback, or alt for an accessible label. Keep the default empty alt for decoration. Pass state, size, shape, palette, accent, eyes, speed, marks, mirror and season directly as props. Use the exact values in the TypeScript definitions. See AI-GUIDE.md for integration notes.
 
-## Choose a mark
+## One from each collection
+
+<p align="center">
+<img src="svg/pivot.svg" width="58" alt="Pivot">
+<img src="svg/query.svg" width="58" alt="Query">
+<img src="svg/nib.svg" width="58" alt="Nib">
+<img src="svg/hush.svg" width="58" alt="Hush">
+<img src="svg/dotcom.svg" width="58" alt="Dotcom">
+<img src="svg/folio.svg" width="58" alt="Folio">
+<img src="svg/north.svg" width="58" alt="North">
+<img src="svg/muse.svg" width="58" alt="Muse">
+<img src="svg/iris.svg" width="58" alt="Iris">
+<img src="svg/laurel.svg" width="58" alt="Laurel">
+<img src="svg/hello.svg" width="58" alt="Hello">
+<img src="svg/focus.svg" width="58" alt="Focus">
+<img src="svg/badge.svg" width="58" alt="Badge">
+<img src="svg/king.svg" width="58" alt="King">
+<img src="svg/rotor.svg" width="58" alt="Rotor">
+<img src="svg/strata.svg" width="58" alt="Strata">
+<img src="svg/cube.svg" width="58" alt="Cube">
+<img src="svg/reef.svg" width="58" alt="Reef">
+<img src="svg/command.svg" width="58" alt="Command">
+<img src="svg/beaconhill.svg" width="58" alt="Beaconhill">
+</p>
+
+[Browse the standalone SVGs](svg/) or copy a file into your app. The idle animation runs without JavaScript.
+
+~~~html
+<img src="/svg/pivot.svg" width="48" height="48" alt="Pivot">
+~~~
+
+<details>
+<summary>Find all 300 designs by use case</summary>
 
 | Mark | Place it in | Collection |
 | --- | --- | --- |
@@ -349,15 +373,7 @@ Pass avatar="Mira" to pin a Faces design or name to choose within the collection
 | Highlands | Outdoor camp | Postcards |
 | Sundown | Evening radio | Postcards |
 
-## Local installation
-
-From the cloned folder, run **npm pack**. Install the resulting archive in your app using its actual path.
-
-~~~sh
-npm install /path/to/akshittiwarii-blinkkin-0.5.0.tgz
-~~~
-
-You can also import blinkkin.mjs directly. It has no runtime dependencies.
+</details>
 
 ## A contact button that responds to a real request
 
@@ -367,7 +383,7 @@ You can also import blinkkin.mjs directly. It has no runtime dependencies.
 ~~~
 
 ~~~js
-import { mountBlinkkin } from "@akshittiwarii/blinkkin"
+import { mountBlinkkin } from "blinkkin"
 
 const send = document.querySelector("#send")
 const status = document.querySelector("#result")
@@ -395,7 +411,7 @@ Use your own form element and endpoint. The component follows the pointer and re
 ## Static generation
 
 ~~~js
-import { blinkkin } from "@akshittiwarii/blinkkin"
+import { blinkkin } from "blinkkin"
 const svg = blinkkin("Pivot", "Idle", { shape: "Circle", size: 48, motion: "Still" })
 ~~~
 
@@ -404,3 +420,9 @@ A mark name selects the exact design. Other strings select a consistent design f
 ## Testing
 
 Run npm ci, then npm test with Node 20 or newer. The tests cover every shape and state and verify all standalone SVGs.
+
+## Support Blinkkin
+
+If you ship a Blinkkin character, [show me where it lives](https://x.com/akshittiwarii). A star helps other developers find the project.
+
+[GitHub Sponsors](https://github.com/sponsors/AkshitTiwarii) · [Buy me a coffee](https://www.buymeacoffee.com/akshittiwarii)

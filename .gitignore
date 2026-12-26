@@ -19,3 +19,7 @@
 !/react.test.mjs
 !/package-lock.json
 !/AI-GUIDE.md
+
+!/.github/
+!/.github/blinkkin.png
+!/.github/FUNDING.yml

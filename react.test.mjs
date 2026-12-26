@@ -3,14 +3,14 @@ import assert from 'node:assert/strict'
 import { createElement as h, act, StrictMode } from 'react'
 import { renderToString } from 'react-dom/server'
 import { parseHTML } from 'linkedom'
-import { getBlinkkin, regions, cards } from '@akshittiwarii/blinkkin'
-import { Avatar } from '@akshittiwarii/blinkkin/react'
-import { Avatar as ServerAvatar } from '@akshittiwarii/blinkkin/server'
-import { FacesAvatar, FacesAvatarGroup } from '@akshittiwarii/blinkkin/faces'
+import { getBlinkkin, regions, cards } from 'blinkkin'
+import { Avatar } from 'blinkkin/react'
+import { Avatar as ServerAvatar } from 'blinkkin/server'
+import { FacesAvatar, FacesAvatarGroup } from 'blinkkin/faces'
 
 test('Collection imports select from the correct pool and have stable server markup', async () => {
   for (const collection of regions) {
-    const pack = await import('@akshittiwarii/blinkkin/' + collection.toLowerCase())
+    const pack = await import('blinkkin/' + collection.toLowerCase())
     const Component = pack[collection + 'Avatar']
     const index = getBlinkkin('Maria Mitchell', collection)
     assert.equal(regions[cards[index].r], collection)

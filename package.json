@@ -1,7 +1,7 @@
 {
-  "name": "@akshittiwarii/blinkkin",
+  "name": "blinkkin",
   "version": "0.6.0",
-  "description": "Interactive SVG marks for portfolio identities, buttons and interface states.",
+  "description": "300 animated SVG avatars and icons for React, Next.js and vanilla JavaScript with pointer tracking and 12 app states.",
   "type": "module",
   "exports": {
     ".": {
@@ -56,7 +56,11 @@
     "portfolio",
     "blinkkin",
     "react",
-    "nextjs"
+    "nextjs",
+    "svg",
+    "typescript",
+    "react-components",
+    "avatar-generator"
   ],
   "devDependencies": {
     "@types/react": "^19.3.4",
@@ -72,5 +76,23 @@
     "react": {
       "optional": true
     }
-  }
+  },
+  "homepage": "https://blinkkin.devs.dev/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/AkshitTiwarii/blinkkin.git"
+  },
+  "bugs": {
+    "url": "https://github.com/AkshitTiwarii/blinkkin/issues"
+  },
+  "funding": [
+    {
+      "type": "github",
+      "url": "https://github.com/sponsors/AkshitTiwarii"
+    },
+    {
+      "type": "individual",
+      "url": "https://www.buymeacoffee.com/akshittiwarii"
+    }
+  ]
 }

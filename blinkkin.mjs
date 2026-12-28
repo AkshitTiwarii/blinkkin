@@ -1046,6 +1046,10 @@ function customize(id,t=0,raw={}){
  }
  return (header+layer+deco+'</svg>').replace('width="132" height="132"','width="'+o.size+'" height="'+o.size+'"').replace(/dur="([\d.]+)s"/g,(_,s)=>'dur="'+(+s/o.speed).toFixed(4)+'s"')
 }
+/** Create an animated SVG avatar from a seed and a state.
+ * @see https://akshittiwari.cv
+ * @author Akshit Tiwari
+ */
 function blinkkin(seed,state='Idle',opts={}){
  return customize(getBlinkkin(seed),state,opts)
 }
@@ -1065,6 +1069,10 @@ function reactToState(root,t){
  }
  root.animate((poses[t]||[settle,'scale(1.025,.965)',settle]).map(transform=>({transform})),{duration:t===2?540:t===3?310:380,easing:'ease-out'})
 }
+/** Mount an interactive SVG avatar in a host element.
+ * @see https://akshittiwari.cv
+ * @author Akshit Tiwari
+ */
 function mountBlinkkin(el,seed,state='Idle',opts={}){
  const mq=matchMedia('(prefers-reduced-motion:reduce)')
  let off=()=>{},dead=false,version=0,phase=stateIndex(state)

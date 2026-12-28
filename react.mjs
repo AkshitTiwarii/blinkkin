@@ -4,6 +4,10 @@ import { createElement as h, useEffect, useId, useRef, useState } from 'react'
 import { blinkkin, cards, mountBlinkkin, regions } from './blinkkin.mjs'
 import { pixels, resolveName, scopeSvg } from './avatar.mjs'
 
+/** Render an animated Blinkkin avatar in React.
+ * @see https://akshittiwari.cv
+ * @author Akshit Tiwari
+ */
 export function Avatar(props) {
   const { state = 'Idle', alt = '', interactive = false, className, src,
     motion, shape, season, palette, speed, accent, eyes, marks, mirror } = props

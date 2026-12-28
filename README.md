@@ -1,10 +1,25 @@
-[![Blinkkin, 300 animated SVG avatars and icons](.github/blinkkin.png)](https://blinkkin.devs.dev/)
+[![npm](https://img.shields.io/npm/v/blinkkin?style=flat-square)](https://www.npmjs.com/package/blinkkin) [![Weekly downloads](https://img.shields.io/npm/dw/blinkkin?style=flat-square)](https://www.npmjs.com/package/blinkkin) [![Bundle size](https://img.shields.io/bundlephobia/minzip/blinkkin?style=flat-square)](https://bundlephobia.com/package/blinkkin) [![Direct dependencies](https://img.shields.io/badge/dependencies-0-238636?style=flat-square)](https://www.npmjs.com/package/blinkkin?activeTab=dependencies) [![License](https://img.shields.io/badge/license-MIT-blue?style=flat-square)](https://github.com/AkshitTiwarii/blinkkin/blob/main/LICENSE) [![GitHub stars](https://img.shields.io/github/stars/AkshitTiwarii/blinkkin?style=flat-square)](https://github.com/AkshitTiwarii/blinkkin/stargazers)
 
 # Blinkkin
 
+Create an animated SVG avatar from a seed and a state.
+
+**[Try the live playground](https://blinkkin.akshittiwari.cv)** · [Akshit Tiwari](https://akshittiwari.cv)
+
+```sh
+npm install blinkkin
+```
+
+```js
+import { blinkkin } from 'blinkkin';
+console.log(blinkkin('Akshit', 'Idle', { size: 96 }));
+```
+
+[![Blinkkin, 300 animated SVG avatars and icons](https://raw.githubusercontent.com/AkshitTiwarii/blinkkin/main/.github/blinkkin.png)](https://blinkkin.akshittiwari.cv/)
+
 Give a profile a face that follows the cursor. Let a send button celebrate when the message lands. Pick from **300 animated SVGs** in 20 collections, each with 12 states and four silhouettes.
 
-**[Explore the library](https://blinkkin.devs.dev/library/) · [Try the playground](https://blinkkin.devs.dev/docs/) · [npm](https://www.npmjs.com/package/blinkkin) · [AI integration guide](AI-GUIDE.md)**
+**[Explore the library](https://blinkkin.akshittiwari.cv/library/) · [Try the playground](https://blinkkin.akshittiwari.cv/docs/) · [npm](https://www.npmjs.com/package/blinkkin) · [AI integration guide](AI-GUIDE.md)**
 
 ## Get started
 
@@ -426,3 +441,11 @@ Run npm ci, then npm test with Node 20 or newer. The tests cover every shape and
 If you ship a Blinkkin character, [show me where it lives](https://x.com/akshittiwarii). A star helps other developers find the project.
 
 [GitHub Sponsors](https://github.com/sponsors/AkshitTiwarii) · [Buy me a coffee](https://www.buymeacoffee.com/akshittiwarii)
+
+## More Open-Source Libraries by Akshit Tiwari
+
+[Pocket Worlds](https://pocketworld.akshittiwari.cv) · [Presence](https://presence.akshittiwari.cv) · [Doodlekit](https://doodlekit.akshittiwari.cv) · [Chartcoal](https://chartcoal.akshittiwari.cv)  
+[Decoupage](https://decoupage.akshittiwari.cv) · [Holofoil](https://holofoil.akshittiwari.cv) · [Keyart](https://keyart.akshittiwari.cv) · [Lunetta](https://lunetta.akshittiwari.cv)  
+[Partenza](https://partenza.akshittiwari.cv) · [Penned](https://penned.akshittiwari.cv) · [Toran](https://toran.akshittiwari.cv)
+
+[Explore the collection](https://akshittiwari.cv) · If this saved you time, drop a [⭐ on GitHub](https://github.com/AkshitTiwarii/blinkkin) or follow [@akshittiwarii](https://x.com/akshittiwarii).

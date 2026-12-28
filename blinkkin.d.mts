@@ -25,6 +25,14 @@ export declare const states: readonly State[]
 export declare const regions: readonly Collection[]
 export declare const cards: ReadonlyArray<{name: Mark; r: number; use: string; color: string; story: string}>
 export declare function getBlinkkin(seed: string, collection?: Collection): number
+/** Create an animated SVG avatar from a seed and a state.
+ * @see https://akshittiwari.cv
+ * @author Akshit Tiwari
+ */
 export declare function blinkkin(seed: Mark | string, state?: State | number, options?: Options): string
 export declare function trackBlinkkin(root: SVGSVGElement, area?: Element): () => void
+/** Mount an interactive SVG avatar in a host element.
+ * @see https://akshittiwari.cv
+ * @author Akshit Tiwari
+ */
 export declare function mountBlinkkin(el: Element, seed: Mark | string, state?: State | number, options?: InteractiveOptions): Actor

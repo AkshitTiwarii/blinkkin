@@ -19,5 +19,9 @@ export interface AvatarGroupProps extends Omit<AvatarProps, 'name' | 'avatar' | 
   avoidDuplicates?: boolean
 }
 
+/** Render an animated Blinkkin avatar in React.
+ * @see https://akshittiwari.cv
+ * @author Akshit Tiwari
+ */
 export declare function Avatar(props: AvatarProps): ReactElement
 export declare function AvatarGroup(props: AvatarGroupProps): ReactElement

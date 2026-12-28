@@ -1,6 +1,6 @@
 {
   "name": "blinkkin",
-  "version": "0.6.0",
+  "version": "0.6.1",
   "description": "300 animated SVG avatars and icons for React, Next.js and vanilla JavaScript with pointer tracking and 12 app states.",
   "type": "module",
   "exports": {
@@ -40,11 +40,18 @@
     "server.d.mts",
     "avatar.mjs",
     "packs/",
-    "AI-GUIDE.md"
+    "AI-GUIDE.md",
+    "README.md",
+    "LICENSE",
+    "llms.txt"
   ],
   "sideEffects": false,
-  "author": "akshittiwarii",
-  "license": "UNLICENSED",
+  "author": {
+    "name": "Akshit Tiwari",
+    "email": "akshittiwari29@gmail.com",
+    "url": "https://akshittiwari.cv"
+  },
+  "license": "MIT",
   "scripts": {
     "test": "node --test library.test.mjs react.test.mjs"
   },
@@ -53,14 +60,13 @@
     "avatars",
     "icons",
     "motion",
-    "portfolio",
-    "blinkkin",
     "react",
     "nextjs",
     "svg",
     "typescript",
-    "react-components",
-    "avatar-generator"
+    "avatar-generator",
+    "zero-dependency",
+    "akshittiwari"
   ],
   "devDependencies": {
     "@types/react": "^19.3.4",
@@ -77,7 +83,7 @@
       "optional": true
     }
   },
-  "homepage": "https://blinkkin.devs.dev/",
+  "homepage": "https://blinkkin.akshittiwari.cv",
   "repository": {
     "type": "git",
     "url": "git+https://github.com/AkshitTiwarii/blinkkin.git"
@@ -92,7 +98,7 @@
     },
     {
       "type": "individual",
-      "url": "https://www.buymeacoffee.com/akshittiwarii"
+      "url": "https://akshittiwari.cv"
     }
   ]
 }

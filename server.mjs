@@ -1,3 +1,4 @@
+/*! blinkkin v0.6.1 | MIT License | https://akshittiwari.cv */
 import { createElement as h } from 'react'
 import { blinkkin } from './blinkkin.mjs'
 import { pixels, resolveName, scopeSvg } from './avatar.mjs'

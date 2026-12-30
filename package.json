@@ -25,6 +25,10 @@
       "types": "./packs/*.d.mts",
       "import": "./packs/*.mjs",
       "default": "./packs/*.mjs"
+    },
+    "./credit": {
+      "types": "./credit.d.mts",
+      "default": "./credit.mjs"
     }
   },
   "main": "./blinkkin.mjs",
@@ -43,13 +47,15 @@
     "AI-GUIDE.md",
     "README.md",
     "LICENSE",
-    "llms.txt"
+    "llms.txt",
+    "credit.mjs",
+    "credit.d.mts"
   ],
   "sideEffects": false,
   "author": {
     "name": "Akshit Tiwari",
     "email": "akshittiwari29@gmail.com",
-    "url": "https://akshittiwari.cv"
+    "url": "https://akshittiwari.cv/libraries/blinkkin"
   },
   "license": "MIT",
   "scripts": {
@@ -83,7 +89,7 @@
       "optional": true
     }
   },
-  "homepage": "https://blinkkin.akshittiwari.cv",
+  "homepage": "https://akshittiwari.cv/libraries/blinkkin",
   "repository": {
     "type": "git",
     "url": "git+https://github.com/AkshitTiwarii/blinkkin.git"
@@ -98,7 +104,7 @@
     },
     {
       "type": "individual",
-      "url": "https://akshittiwari.cv"
+      "url": "https://akshittiwari.cv/libraries/blinkkin"
     }
   ]
 }

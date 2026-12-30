@@ -9,6 +9,8 @@ export interface AvatarProps extends Omit<Options, 'motion'> {
   motion?: Options['motion'] | 'hover'
   state?: State
   alt?: string
+  /** Optional visible credit, off by default. */
+  showCredit?: boolean
   className?: string
   src?: string
 }

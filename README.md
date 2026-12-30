@@ -449,3 +449,31 @@ If you ship a Blinkkin character, [show me where it lives](https://x.com/akshitt
 [Partenza](https://partenza.akshittiwari.cv) · [Penned](https://penned.akshittiwari.cv) · [Toran](https://toran.akshittiwari.cv)
 
 [Explore the collection](https://akshittiwari.cv) · If this saved you time, drop a [⭐ on GitHub](https://github.com/AkshitTiwarii/blinkkin) or follow [@akshittiwarii](https://x.com/akshittiwarii).
+
+[Canonical documentation](https://akshittiwari.cv/libraries/blinkkin) · [Community showcase](https://akshittiwari.cv/showcase)
+
+## Attribution (Optional)
+
+Visible credit is off by default. No backlink is required. Keep the MIT notice when redistributing code.
+
+Import the helper only if needed. Give the host `position: relative` and enough room in the lower right.
+
+```js
+import { createCredit } from 'blinkkin/credit'
+const credit = createCredit({ showCredit: true })
+if (credit) host.append(credit)
+// On unmount
+credit?.remove()
+```
+
+React users can set `showCredit={true}` on `Avatar`. This adds a wrapper with a link beneath the artwork. Leave it off inside interactive elements.
+
+## Colophon / Credit Snippet
+
+```md
+Built with [Blinkkin](https://akshittiwari.cv/libraries/blinkkin)
+```
+
+```html
+Built with <a href="https://akshittiwari.cv/libraries/blinkkin">Blinkkin</a>
+```

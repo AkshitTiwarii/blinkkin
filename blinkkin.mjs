@@ -1,3 +1,4 @@
+/*! blinkkin v0.6.1 | MIT License | https://akshittiwari.cv */
 // Ink, paper and an adjustable spot color. Each mark has its own drawing and choreography.
 const K='#10100f',W='#fffdf4',Y='#ffcf51',R='#fa6543',O='#ff8b3b'
 const regions=['Identity','Actions','Feedback']

@@ -44,3 +44,5 @@ See ./blinkkin.d.mts for referenced types and overloads.
 - [Playground and docs](https://blinkkin.akshittiwari.cv)
 - [GitHub](https://github.com/AkshitTiwarii/blinkkin)
 - [Akshit Tiwari](https://akshittiwari.cv)
+
+[Canonical documentation](https://akshittiwari.cv/libraries/blinkkin) · [Community showcase](https://akshittiwari.cv/showcase)

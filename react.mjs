@@ -1,3 +1,4 @@
+/*! blinkkin v0.6.1 | MIT License | https://akshittiwari.cv */
 'use client'
 
 import { createElement as h, useEffect, useId, useRef, useState } from 'react'
@@ -43,8 +44,8 @@ export function Avatar(props) {
     return () => { mark.destroy(); actor.current = null }
   }, [photo, name, size, interactive, shape, season, palette, speed, accent, eyes, marks, mirror, playback])
 
-  if (photo) return h('img', { src, width: size, height: size, alt, className, onError: () => setFailed(src) })
-  return h('span', {
+  const art = photo ? h('img', { src, width: size, height: size, alt, className, onError: () => setFailed(src) })
+    : h('span', {
     ref: host, className, role: alt ? 'img' : undefined,
     'aria-label': alt || undefined, 'aria-hidden': !alt || undefined,
     style: { display: 'inline-block', width: size, height: size, verticalAlign: 'middle' },
@@ -52,6 +53,11 @@ export function Avatar(props) {
     onPointerLeave: motion === 'hover' ? () => setHover(false) : undefined,
     dangerouslySetInnerHTML: initial
   })
+  if (props.showCredit !== true) return art
+  return h('span', { style: { position: 'relative', display: 'inline-block', paddingBottom: 26 } }, art,
+    h('a', { href: 'https://akshittiwari.cv', target: '_blank', rel: 'noopener',
+      style: { position: 'absolute', bottom: 0, right: 0, whiteSpace: 'nowrap', font: '12px/2 system-ui', color: 'inherit', textDecoration: 'underline' }
+    }, 'Built with Blinkkin'))
 }
 
 export function AvatarGroup({ names, max = 5, avoidDuplicates = false, ...props }) {
